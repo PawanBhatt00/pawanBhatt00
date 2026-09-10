@@ -235,5 +235,5 @@ I'm always interested in:
 </p>
 
 <p align="center">
-  ⭐ If you find my projects interesting, consider starring them!
+  ⭐ If you find my projects interesting, consider starring them
 </p>
